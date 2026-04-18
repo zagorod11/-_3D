@@ -1,0 +1,96 @@
+@media(max-width: 1140px) {
+	body{
+		background-color: pink;
+	}
+	.head-title{
+		font-size: 46px;
+		color: lightgreen;
+	}
+	.head-subtitle{
+		font-size: 24px;
+		color: lightgreen;
+	}
+	.card{
+		widht: calc(50% - 15px);
+	}
+	.footer{
+		padding-top: 50%;
+		padding-bottom: 50%;
+	}
+	.footer-row > * + *{
+		margin-bottom: 40px;
+	}
+	.footer-icons-list ul{
+		justify-content: center;
+	}
+}
+
+@media(max-width: 760px){
+	body{
+		background-color: greenyellow;
+		margin-right: 8px;
+		margin-left: 8px;
+	}
+	.section-header{
+		font-size: 32px;
+		padding-bottom: 30px;
+	}
+	.header-title{
+		font-size: 42px;
+		color: cyan;
+	}
+	.header-subtitle{
+		font-size: 16px;
+		color: cyan;
+	}
+	.portfolio{
+		padding-top: 40px;
+		padding-bottom: 60px;
+	}
+	.section-header{
+		font-size: 32px;
+		padding-bottom: 30px;
+	}
+	.portfolio-cards-wrapper{
+		justify-content: center;
+	}
+	.card{
+		padding: 15px;
+		width: 100%;
+	}
+	.card:nth-last-child(2){
+		margin-bottom: 30px;
+	}
+	.card-img{
+		margin-bottom: 10px;
+	}
+	.card-title{
+		font-size: 18px;
+		margin-bottom: 10px;
+	}
+	.card p{
+		font-size: 14px;
+	}
+	.footer-row{
+		flex-direction: column-reverse;
+		align-items: center;
+		text-align: center;	
+	}
+	.fopter-copyright-name{
+		margin-bottom: 5px;
+		margin-left: 0px;
+		font-size: 18px;
+	}
+	.fopter-copyright p{
+		font-size: 14px
+	}
+	.footer-icons p{
+		font-size: 14px
+	}
+	.footer-contacts{
+		font-size:14px;
+		margin: 15px;
+		margin-top: 10px;
+		flex-wrap: wrap;
+	}
+}
